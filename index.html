@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Fitness Tracker</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      margin: 0;
+      padding: 20px;
+    }
+    .tracker-container {
+      background: #fff;
+      max-width: 500px;
+      margin: auto;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    h2 {
+      text-align: center;
+      color: #333;
+    }
+    label {
+      font-weight: bold;
+      display: block;
+      margin-top: 15px;
+    }
+    input[type="text"],
+    input[type="number"],
+    input[type="date"] {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    button {
+      display: block;
+      width: 100%;
+      background: #28a745;
+      color: white;
+      padding: 12px;
+      border: none;
+      margin-top: 20px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+    button:hover {
+      background: #218838;
+    }
+  </style>
+</head>
+<body>
+  <div class="tracker-container">
+    <h2>Fitness Tracker</h2>
+    <form>
+      <label for="name">Name:</label>
+      <input type="text" id="name" placeholder="Your name">
+
+      <label for="date">Date:</label>
+      <input type="date" id="date">
+
+      <label for="steps">Steps Taken:</label>
+      <input type="number" id="steps" placeholder="e.g. 10000">
+
+      <label for="water">Water Intake (liters):</label>
+      <input type="number" step="0.1" id="water" placeholder="e.g. 2.5">
+
+      <label for="sleep">Sleep (hours):</label>
+      <input type="number" step="0.1" id="sleep" placeholder="e.g. 7.5">
+
+      <label for="calories">Calories Consumed:</label>
+      <input type="number" id="calories" placeholder="e.g. 2200">
+
+      <button type="button" onclick="submitData()">Submit</button>
+    </form>
+  </div>
+
+  <script>
+    function submitData() {
+      const name = document.getElementById('name').value;
+      const date = document.getElementById('date').value;
+      const steps = document.getElementById('steps').value;
+      const water = document.getElementById('water').value;
+      const sleep = document.getElementById('sleep').value;
+      const calories = document.getElementById('calories').value;
+
+      alert(`✅ Fitness Data Submitted!\n\nName: ${name}\nDate: ${date}\nSteps: ${steps}\nWater: ${water}L\nSleep: ${sleep}h\nCalories: ${calories}`);
+    }
+  </script>
+</body>
+</html>
